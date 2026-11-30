@@ -1309,13 +1309,18 @@ Building an LLM involves data collection, preprocessing, tokenization, pre-train
 
 # Conclusion: ChatGPT vs Claude
 
-| Evaluation Criteria    | ChatGPT                                                                           | Claude                                                              |
-| ---------------------- | --------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| Accuracy               | Very Good – Provided clear, detailed and technically correct information.         | Good – Provided relevant information with good explanations.   |
-| Creativity             | Excellent – Used examples, structured answers and creative explanations.          | Good – Presented answers clearly with fewer examples.               |
-| Hallucination          | Good – Responses were reliable and relevant to the questions.               | Moderate – Some details required additional verification.           |
-| Reasoning              | Excellent – Explained concepts logically with step-by-step explanations.          | Very Good – Provided logical explanations with good understanding.  |
-| Speed                  | Very Fast – Generated detailed responses quickly.                                 | Fast – Generated useful responses within a reasonable time.         |
+
+Evaluation Criteria | ChatGPT | Claude
+
+Accuracy | Very Good – Provided relevant explanations and technically detailed information. | Very Good – Provided detailed explanations and additional technical concepts.
+
+Creativity | Excellent – Used examples, structured answers and clear diagrams. | Very Good – Used technical examples and detailed architecture explanations.
+
+Hallucination | Not Fully Verified – Content was relevant, but independent fact-checking was not performed. | Not Fully Verified – Content was relevant, but independent fact-checking was not performed.
+
+Reasoning | Excellent – Explained concepts logically with step-by-step processes. | Very Good – Provided logical explanations with detailed technical information.
+
+Speed | Not Evaluated – Response generation time was not recorded. | Not Evaluated – Response generation time was not recorded.
 
 # Result
 The five prompts were successfully created and tested using ChatGPT and Claude. The responses were compared based on accuracy, creativity, hallucination, reasoning, speed, and engineering usefulness. The experiment helped identify the strengths and differences between the two AI tools in explaining Generative AI concepts and their applications.
