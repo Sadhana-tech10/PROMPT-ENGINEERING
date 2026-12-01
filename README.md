@@ -1309,18 +1309,18 @@ Building an LLM involves data collection, preprocessing, tokenization, pre-train
 
 # Conclusion: ChatGPT vs Claude
 
+## Conclusion: ChatGPT vs Claude
 
-Evaluation Criteria | ChatGPT | Claude
+| **Evaluation Criteria** | **ChatGPT** | **Claude** |
+|---|---|---|
+| Accuracy | Very Good – Provided relevant and technically detailed information. | Very Good – Provided detailed explanations and technical concepts. |
+| Creativity | Excellent – Used examples, structured answers and clear diagrams. | Very Good – Used technical examples and architecture explanations. |
+| Hallucination | Good – Responses were relevant, but some details need verification. | Good – Responses were relevant, but some details need verification. |
+| Reasoning | Excellent – Explained concepts logically with step-by-step processes. | Very Good – Provided logical explanations with technical details. |
+| Speed | Not Evaluated – Response time was not recorded. | Not Evaluated – Response time was not recorded. |
 
-Accuracy | Very Good – Provided relevant explanations and technically detailed information. | Very Good – Provided detailed explanations and additional technical concepts.
+**Conclusion:**
 
-Creativity | Excellent – Used examples, structured answers and clear diagrams. | Very Good – Used technical examples and detailed architecture explanations.
-
-Hallucination | Not Fully Verified – Content was relevant, but independent fact-checking was not performed. | Not Fully Verified – Content was relevant, but independent fact-checking was not performed.
-
-Reasoning | Excellent – Explained concepts logically with step-by-step processes. | Very Good – Provided logical explanations with detailed technical information.
-
-Speed | Not Evaluated – Response generation time was not recorded. | Not Evaluated – Response generation time was not recorded.
-
+Both ChatGPT and Claude provided useful information. ChatGPT performed well in structured explanations, while Claude provided more technical details and advanced concepts. Both tools are useful for learning and preparing technical reports.
 # Result
 The five prompts were successfully created and tested using ChatGPT and Claude. The responses were compared based on accuracy, creativity, hallucination, reasoning, speed, and engineering usefulness. The experiment helped identify the strengths and differences between the two AI tools in explaining Generative AI concepts and their applications.
